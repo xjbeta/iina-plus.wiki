@@ -17,7 +17,7 @@ pip3 install you-get --upgrade
 #### 使用Python 3 (不支持homebrew)
 
 ```
-pip3 install you-get --upgrade
+pip3 install ykdl --upgrade
 ```
 ## 3.下载安装 IINA plus
 [Release](https://github.com/xjbeta/iina-plus/releases)
