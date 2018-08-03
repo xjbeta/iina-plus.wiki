@@ -31,7 +31,7 @@ pip3 install ykdl --upgrade
 ## 6.常见问题
 * IINA 播放斗鱼直播只能播放几秒
 
-`打开IINA -> 设置 -> 网络 -> 取消勾选使用youtube-dl`
+`打开IINA -> 设置 -> 网络 -> 取消勾选使用youtube-dl (这会导致一些别的问题)`
 
 * 来自身份不明的开发者 (99刀没续上emmmm)
 
