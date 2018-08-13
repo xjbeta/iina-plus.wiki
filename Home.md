@@ -1,4 +1,4 @@
-# 无脑教程
+# 无脑教程 v0.2
 ## 1.安装一个播放器
 #### [IINA](https://lhc70000.github.io/iina/) 或者 [mpv](https://mpv.io/) 任选其一 (强烈推荐iina
 
@@ -22,16 +22,16 @@ pip3 install ykdl --upgrade
 ## 3.下载安装 IINA plus
 [Release](https://github.com/xjbeta/iina-plus/releases)
 ## 4.检查IINA plus设置
-![](https://i.imgur.com/lRAWaIl.png)
+![](https://i.imgur.com/ELWpCao.png)
 ## 5.解析直播链接
-![](https://i.imgur.com/u36KZjz.png)
+![](https://i.imgur.com/1ADBwGQ.png)
 
 #### 主界面中间空白处右键可添加书签  双击即可快速解析链接
 
 ## 6.常见问题
-* IINA 播放斗鱼直播只能播放几秒
+* b站 主站视频 iina无法播放或时长不对
 
-`打开IINA -> 设置 -> 网络 -> 取消勾选使用youtube-dl (这会导致一些别的问题)`
+`等iina 修复 edl 链接的更新`
 
 * 来自身份不明的开发者 (99刀没续上emmmm)
 
